@@ -1,22 +1,30 @@
 {
-  "_lastCrawled": "2026-12-02T16:27:51.326Z",
+  "_lastCrawled": "2026-12-03T20:45:33.049Z",
   "_crawlerVersion": "1.0.0",
   "boats": {
     "sawaura": {
-      "lastSuccess": "2026-12-02T16:27:52.236Z",
+      "lastSuccess": "2026-12-03T20:45:33.743Z",
       "catches": [],
       "source": "https://www.fishing-v.jp/choka/choka_detail.php?s=12074",
       "parser": "fishing-v"
     },
     "watanabe": {
-      "lastSuccess": "2026-12-02T16:27:52.716Z",
+      "lastSuccess": "2026-12-03T20:45:34.435Z",
       "catches": [],
       "source": "https://www.fishing-v.jp/choka/detail.php?s=172",
       "parser": "fishing-v"
     },
     "fukagawa-yoshinoya": {
-      "lastSuccess": "2026-12-02T16:27:52.702Z",
+      "lastSuccess": "2026-12-03T20:45:34.303Z",
       "catches": [
+        {
+          "date": "2026-12-02",
+          "fish": "サワラ",
+          "countMin": 1,
+          "countMax": 1,
+          "sizeRange": null,
+          "comment": "釣行日：2026年12月2日（水）小潮 サワラ 最大85cm 合計1匹 タチウオ ワラサ 【サワラ船】今日は横浜沖からスタートしました。反応も乏しく、木更津寄りに捜索しているとまとまった反応に遭遇！早…"
+        },
         {
           "date": "2026-11-23",
           "fish": "ワラサ",
@@ -30,14 +38,30 @@
       "parser": "chowari"
     },
     "tsurikou": {
-      "lastSuccess": "2026-12-02T16:27:52.819Z",
+      "lastSuccess": "2026-12-03T20:45:34.451Z",
       "catches": [],
       "source": "https://www.marines-net.co.jp/inn/tsurikouhonke",
       "parser": "marines-net"
     },
     "icfc": {
-      "lastSuccess": "2026-12-02T16:27:53.122Z",
+      "lastSuccess": "2026-12-03T20:45:34.542Z",
       "catches": [
+        {
+          "date": "2026-12-03",
+          "fish": "イナダ",
+          "countMin": 6,
+          "countMax": 6,
+          "sizeRange": null,
+          "comment": "12/3 サワラ便 太郎 今日はサワラ狙いで出船！良いサイズが跳ねてるあたりでBETOBETO WIND SW ！良いサイズ！BETOBETO WIND SW 連発！もう1回ヒットしました。後半はボイ…"
+        },
+        {
+          "date": "2026-12-03",
+          "fish": "サワラ",
+          "countMin": 3,
+          "countMax": 3,
+          "sizeRange": null,
+          "comment": "12/3 サワラ便 太郎 今日はサワラ狙いで出船！良いサイズが跳ねてるあたりでBETOBETO WIND SW ！良いサイズ！BETOBETO WIND SW 連発！もう1回ヒットしました。後半はボイ…"
+        },
         {
           "date": "2026-11-29",
           "fish": "シーバス",
@@ -171,25 +195,25 @@
       "parser": "rss"
     },
     "iwataya": {
-      "lastSuccess": "2026-12-02T16:27:54.124Z",
+      "lastSuccess": "2026-12-03T20:45:35.410Z",
       "catches": [],
       "source": "https://www.funayado-iwataya.com/",
       "parser": "generic"
     },
     "bentenya": {
-      "lastSuccess": "2026-12-02T16:27:54.528Z",
+      "lastSuccess": "2026-12-03T20:45:35.650Z",
       "catches": [],
       "source": "https://bentenya.com/",
       "parser": "generic"
     },
     "yoshikyu": {
-      "lastSuccess": "2026-12-02T16:27:54.723Z",
+      "lastSuccess": "2026-12-03T20:45:35.862Z",
       "catches": [],
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-yoshikyu.htm",
       "parser": "gyo-ne-jp"
     },
     "yonemoto": {
-      "lastSuccess": "2026-12-02T16:27:54.715Z",
+      "lastSuccess": "2026-12-03T20:45:35.849Z",
       "catches": [
         {
           "date": "2026-12-01",
@@ -294,29 +318,13 @@
           "countMax": 4,
           "sizeRange": null,
           "comment": "11月4日の水曜日もｼｮｰﾄLTアジ船で出船ができました。お越しになられた釣り人の皆さま、誠にありがとうございましたm(_ _)m。今日は北風が少し吹くチョイボチャな海上で、曇り空で天気予報を通りに後…"
-        },
-        {
-          "date": "2026-11-02",
-          "fish": "マダイ",
-          "countMin": 3,
-          "countMax": 3,
-          "sizeRange": null,
-          "comment": "2026/11/02 発信 《早朝の桟橋や船上は大変滑りやすくなっています。足元には充分気をつけて歩くようにお願いしますm(_ _)m》≪船釣りはマイ・ライフジャケットで！！≫◎乗合船は全船予約制とな…"
-        },
-        {
-          "date": "2026-11-02",
-          "fish": "クロダイ",
-          "countMin": 20,
-          "countMax": 20,
-          "sizeRange": null,
-          "comment": "11月2日の月曜日もｼｮｰﾄLTアジ船で出船ができました～♪(^^)。お越しになられた釣り人の皆さま、誠にありがとうございましたm(_ _)m。今日は朝の前半は秋晴れの穏やかな最高の釣り日和で後半は次…"
         }
       ],
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-yonemoto.htm",
       "parser": "gyo-ne-jp"
     },
     "tadahiko": {
-      "lastSuccess": "2026-12-02T16:27:55.445Z",
+      "lastSuccess": "2026-12-03T20:45:36.337Z",
       "catches": [],
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-tadahiko.htm",
       "parser": "gyo-ne-jp"
