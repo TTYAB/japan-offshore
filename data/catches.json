@@ -1,16 +1,24 @@
 {
-  "_lastCrawled": "2026-12-11T10:39:49.758Z",
+  "_lastCrawled": "2026-12-12T10:46:40.871Z",
   "_crawlerVersion": "1.0.0",
   "boats": {
     "sawaura": {
-      "lastSuccess": "2026-12-11T10:39:50.938Z",
+      "lastSuccess": "2026-12-12T10:46:41.957Z",
       "catches": [],
       "source": "https://www.fishing-v.jp/choka/choka_detail.php?s=12074",
       "parser": "fishing-v"
     },
     "watanabe": {
-      "lastSuccess": "2026-12-11T10:39:51.142Z",
+      "lastSuccess": "2026-12-12T10:46:42.379Z",
       "catches": [
+        {
+          "date": "2026-12-11",
+          "fish": "トラフグ",
+          "countMin": 4,
+          "countMax": 4,
+          "sizeRange": null,
+          "comment": "2026年12月11日(金) 魚種 匹数 大きさ 重さ 特記 ポイント 1 午前LTアジ 30～62 匹 17～28 cm 本牧沖 2 タチウオ 4～10 匹 75～105 cm 川崎沖水深20～28…"
+        },
         {
           "date": "2026-12-08",
           "fish": "トラフグ",
@@ -24,7 +32,7 @@
       "parser": "fishing-v"
     },
     "fukagawa-yoshinoya": {
-      "lastSuccess": "2026-12-11T10:39:51.120Z",
+      "lastSuccess": "2026-12-12T10:46:42.365Z",
       "catches": [
         {
           "date": "2026-12-02",
@@ -47,13 +55,13 @@
       "parser": "chowari"
     },
     "tsurikou": {
-      "lastSuccess": "2026-12-11T10:39:51.308Z",
+      "lastSuccess": "2026-12-12T10:46:42.593Z",
       "catches": [],
       "source": "https://www.marines-net.co.jp/inn/tsurikouhonke",
       "parser": "marines-net"
     },
     "icfc": {
-      "lastSuccess": "2026-12-11T10:39:51.817Z",
+      "lastSuccess": "2026-12-12T10:46:42.462Z",
       "catches": [
         {
           "date": "2026-12-05",
@@ -188,13 +196,13 @@
       "parser": "rss"
     },
     "iwataya": {
-      "lastSuccess": "2026-12-11T10:39:52.810Z",
+      "lastSuccess": "2026-12-12T10:46:43.598Z",
       "catches": [],
       "source": "https://www.funayado-iwataya.com/",
       "parser": "generic"
     },
     "bentenya": {
-      "lastSuccess": "2026-12-11T10:39:53.168Z",
+      "lastSuccess": "2026-12-12T10:46:43.762Z",
       "catches": [],
       "source": "https://bentenya.com/",
       "parser": "generic"
@@ -205,7 +213,7 @@
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-yoshikyu.htm",
       "parser": "gyo-ne-jp",
       "lastError": "fetch failed",
-      "lastErrorAt": "2026-12-11T10:40:02.288Z"
+      "lastErrorAt": "2026-12-12T10:46:52.893Z"
     },
     "yonemoto": {
       "lastSuccess": "2026-12-10T09:04:08.168Z",
@@ -294,7 +302,7 @@
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-yonemoto.htm",
       "parser": "gyo-ne-jp",
       "lastError": "fetch failed",
-      "lastErrorAt": "2026-12-11T10:40:02.287Z"
+      "lastErrorAt": "2026-12-12T10:46:52.893Z"
     },
     "tadahiko": {
       "lastSuccess": "2026-12-10T09:04:08.405Z",
@@ -302,7 +310,7 @@
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-tadahiko.htm",
       "parser": "gyo-ne-jp",
       "lastError": "fetch failed",
-      "lastErrorAt": "2026-12-11T10:40:02.286Z"
+      "lastErrorAt": "2026-12-12T10:46:52.892Z"
     }
   },
   "errors": [
@@ -311,11 +319,11 @@
       "error": "fetch failed"
     },
     {
-      "boatId": "yonemoto",
+      "boatId": "yoshikyu",
       "error": "fetch failed"
     },
     {
-      "boatId": "yoshikyu",
+      "boatId": "yonemoto",
       "error": "fetch failed"
     }
   ],
