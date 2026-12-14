@@ -1,15 +1,15 @@
 {
-  "_lastCrawled": "2026-12-13T08:55:10.777Z",
+  "_lastCrawled": "2026-12-14T09:12:10.249Z",
   "_crawlerVersion": "1.0.0",
   "boats": {
     "sawaura": {
-      "lastSuccess": "2026-12-13T08:55:11.806Z",
+      "lastSuccess": "2026-12-14T09:12:11.422Z",
       "catches": [],
       "source": "https://www.fishing-v.jp/choka/choka_detail.php?s=12074",
       "parser": "fishing-v"
     },
     "watanabe": {
-      "lastSuccess": "2026-12-13T08:55:12.004Z",
+      "lastSuccess": "2026-12-14T09:12:11.723Z",
       "catches": [
         {
           "date": "2026-12-11",
@@ -32,7 +32,7 @@
       "parser": "fishing-v"
     },
     "fukagawa-yoshinoya": {
-      "lastSuccess": "2026-12-13T08:55:12.033Z",
+      "lastSuccess": "2026-12-14T09:12:11.546Z",
       "catches": [
         {
           "date": "2026-12-02",
@@ -55,13 +55,13 @@
       "parser": "chowari"
     },
     "tsurikou": {
-      "lastSuccess": "2026-12-13T08:55:12.110Z",
+      "lastSuccess": "2026-12-14T09:12:11.711Z",
       "catches": [],
       "source": "https://www.marines-net.co.jp/inn/tsurikouhonke",
       "parser": "marines-net"
     },
     "icfc": {
-      "lastSuccess": "2026-12-13T08:55:13.063Z",
+      "lastSuccess": "2026-12-14T09:12:11.944Z",
       "catches": [
         {
           "date": "2026-12-05",
@@ -158,43 +158,19 @@
           "countMax": 5,
           "sizeRange": null,
           "comment": "11/15 シーバス便 太郎 今日はシーバス狙いで出船！まずはコノフラット！ダヴィンチ！レイジーハード！ダヴィンチで追加でした！無事全員キャッチです！雨の中ありがとうございました&#128583;&#…"
-        },
-        {
-          "date": "2026-11-13",
-          "fish": "シーバス",
-          "countMin": 7,
-          "countMax": 7,
-          "sizeRange": null,
-          "comment": "11/13 シーバスロング便 コマツ 昨日は良かったのパターンでしたが、ハマる方は！安定のレイジー1人舞台移動しても笑セーフ&#129315;その後も1人の方のみアタリ続けましたレイジーはハマると強い…"
-        },
-        {
-          "date": "2026-11-13",
-          "fish": "イナダ",
-          "countMin": 4,
-          "countMax": 4,
-          "sizeRange": null,
-          "comment": "11/13 サワラ便 太郎 今日はサワラ狙いで出船！今日は朝からポツポツヒット！トラフグ出現色々釣れます！モンスーンブレイカー！F5 125cmのドラゴン！サゴシ10本イナダ4本太刀魚2本本日はご乗船…"
-        },
-        {
-          "date": "2026-11-13",
-          "fish": "タチウオ",
-          "countMin": 2,
-          "countMax": 2,
-          "sizeRange": null,
-          "comment": "11/13 サワラ便 太郎 今日はサワラ狙いで出船！今日は朝からポツポツヒット！トラフグ出現色々釣れます！モンスーンブレイカー！F5 125cmのドラゴン！サゴシ10本イナダ4本太刀魚2本本日はご乗船…"
         }
       ],
       "source": "https://icfc.jugem.jp/?mode=rss",
       "parser": "rss"
     },
     "iwataya": {
-      "lastSuccess": "2026-12-13T08:55:14.017Z",
+      "lastSuccess": "2026-12-14T09:12:12.925Z",
       "catches": [],
       "source": "https://www.funayado-iwataya.com/",
       "parser": "generic"
     },
     "bentenya": {
-      "lastSuccess": "2026-12-13T08:55:14.577Z",
+      "lastSuccess": "2026-12-14T09:12:13.059Z",
       "catches": [],
       "source": "https://bentenya.com/",
       "parser": "generic"
@@ -205,7 +181,7 @@
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-yoshikyu.htm",
       "parser": "gyo-ne-jp",
       "lastError": "fetch failed",
-      "lastErrorAt": "2026-12-13T08:55:23.544Z"
+      "lastErrorAt": "2026-12-14T09:12:22.420Z"
     },
     "yonemoto": {
       "lastSuccess": "2026-12-10T09:04:08.168Z",
@@ -294,7 +270,7 @@
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-yonemoto.htm",
       "parser": "gyo-ne-jp",
       "lastError": "fetch failed",
-      "lastErrorAt": "2026-12-13T08:55:23.543Z"
+      "lastErrorAt": "2026-12-14T09:12:22.420Z"
     },
     "tadahiko": {
       "lastSuccess": "2026-12-10T09:04:08.405Z",
@@ -302,7 +278,7 @@
       "source": "https://www.gyo.ne.jp/rep_tsuri_view%7CCID-tadahiko.htm",
       "parser": "gyo-ne-jp",
       "lastError": "fetch failed",
-      "lastErrorAt": "2026-12-13T08:55:23.543Z"
+      "lastErrorAt": "2026-12-14T09:12:22.419Z"
     }
   },
   "errors": [
